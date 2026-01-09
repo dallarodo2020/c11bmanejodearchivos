@@ -1,0 +1,14 @@
+/home/rodolfo/Documentos/Curso de C/c11bmanejodearchivos/obj/Debug/net9.0/c11bmanejodearchivos.GeneratedMSBuildEditorConfig.editorconfig
+/home/rodolfo/Documentos/Curso de C/c11bmanejodearchivos/obj/Debug/net9.0/c11bmanejodearchivos.AssemblyInfoInputs.cache
+/home/rodolfo/Documentos/Curso de C/c11bmanejodearchivos/obj/Debug/net9.0/c11bmanejodearchivos.AssemblyInfo.cs
+/home/rodolfo/Documentos/Curso de C/c11bmanejodearchivos/obj/Debug/net9.0/c11bmanejodearchivos.csproj.CoreCompileInputs.cache
+/home/rodolfo/Documentos/Curso de C/c11bmanejodearchivos/bin/Debug/net9.0/c11bmanejodearchivos
+/home/rodolfo/Documentos/Curso de C/c11bmanejodearchivos/bin/Debug/net9.0/c11bmanejodearchivos.deps.json
+/home/rodolfo/Documentos/Curso de C/c11bmanejodearchivos/bin/Debug/net9.0/c11bmanejodearchivos.runtimeconfig.json
+/home/rodolfo/Documentos/Curso de C/c11bmanejodearchivos/bin/Debug/net9.0/c11bmanejodearchivos.dll
+/home/rodolfo/Documentos/Curso de C/c11bmanejodearchivos/bin/Debug/net9.0/c11bmanejodearchivos.pdb
+/home/rodolfo/Documentos/Curso de C/c11bmanejodearchivos/obj/Debug/net9.0/c11bmanejodearchivos.dll
+/home/rodolfo/Documentos/Curso de C/c11bmanejodearchivos/obj/Debug/net9.0/refint/c11bmanejodearchivos.dll
+/home/rodolfo/Documentos/Curso de C/c11bmanejodearchivos/obj/Debug/net9.0/c11bmanejodearchivos.pdb
+/home/rodolfo/Documentos/Curso de C/c11bmanejodearchivos/obj/Debug/net9.0/c11bmanejodearchivos.genruntimeconfig.cache
+/home/rodolfo/Documentos/Curso de C/c11bmanejodearchivos/obj/Debug/net9.0/ref/c11bmanejodearchivos.dll
